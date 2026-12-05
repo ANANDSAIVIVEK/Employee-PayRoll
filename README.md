@@ -1,8 +1,8 @@
-Employee Payroll System
+# Employee Payroll System
 
-A Java console application for managing employee records, leave balances, and payroll. It uses an abstract 'Employee' class with full-time, part-time, intern, and contract employee subclasses.
+A Java console application for managing employee records, leave balances, and payroll. It uses an abstract `Employee` class with full-time, part-time, intern, and contract employee subclasses.
 
-Requirements
+## Requirements
 
 - Java 25 (the Eclipse project is configured for JavaSE-25)
 - Eclipse IDE, or a Java 25 JDK
@@ -10,7 +10,7 @@ Requirements
 ## Run in Eclipse
 
 1. Import the project into Eclipse as an existing Java project.
-2. Open 'src/employeepayroll/PayrollApplication.java'.
+2. Open `src/employeepayroll/PayrollApplication.java`.
 3. Run `PayrollApplication` as a Java application.
 
 The main class is `employeepayroll.PayrollApplication` in the `employeepayroll` module.
@@ -19,12 +19,12 @@ The main class is `employeepayroll.PayrollApplication` in the `employeepayroll` 
 
 From the project root, compile the source files and run the module:
 
-powershell
+```powershell
 javac -d out src/module-info.java src/employeepayroll/*.java
 java --module-path out --module employeepayroll/employeepayroll.PayrollApplication
+```
 
-
-Console menu
+## Console menu
 
 1. Add Employee
 2. Apply Leave
@@ -52,8 +52,9 @@ Net salary is gross earnings minus other deductions and tax. The part-time and i
 
 The starting leave balance is entered when an employee is added. A leave request is approved only when the requested number of days is positive and does not exceed the employee's remaining balance. Approved leave is deducted from that balance.
 
-**Project layout**
+## Project layout
 
+```text
 src/
 ├── module-info.java
 └── employeepayroll/
@@ -63,3 +64,4 @@ src/
     ├── Intern.java
     ├── ContractEmployee.java
     └── PayrollApplication.java
+```
